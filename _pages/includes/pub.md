@@ -109,9 +109,9 @@ Ke Lei#, Yu Zhang#, **Changhao Pan**#, et al.
 
 - `ACMMM-2025` [ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting](https://arxiv.org/abs/2504.20630), Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al. \| [![](https://img.shields.io/github/stars/AaronZ345/ISDrama?style=social&label=ISDrama+Stars)](https://github.com/AaronZ345/ISDrama) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue?label=Dataset)](https://huggingface.co/datasets/AaronZ345/MRSDrama) [**Project**](https://aaronz345.github.io/ISDramaDemo/) 
 
-- `EMNLP-2026` One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing, Ke Lei, Chenyuhao Wen, Yu Zhang, Wenxiang Guo, **Changhao Pan**, et al.
+- `EMNLP-2026` [SwanWeave: One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing](https://arxiv.org/abs/2609.04975), Ke Lei, Chenyuhao Wen, Yu Zhang, Wenxiang Guo, **Changhao Pan**, et al. \| [![](https://img.shields.io/github/stars/MM-Speech/SwanWeave?style=social&label=SwanWeave+Stars)](https://github.com/MM-Speech/SwanWeave)
 
-- `EMNLP-2026` CSAVocoder: A Causal Spatial Audio Vocoder Towards Real-Time Spatial Audio Generation, Zhiyuan Zhu, Han Wang, Wenxiang Guo, Yu Zhang, **Changhao Pan**, et al.
+- `EMNLP-2026` [CSAVocoder: A Causal Spatial Audio Vocoder Towards Real-Time Spatial Audio Generation](https://arxiv.org/abs/2608.25404), Zhiyuan Zhu, Han Wang, Wenxiang Guo, Yu Zhang, **Changhao Pan**, et al.
 
 - `AACL-IJCNLP-2025` [ASAudio: A Survey of Advanced Spatial Audio Research](https://arxiv.org/abs/2508.10924), Zhiyuan Zhu, Yu Zhang, Wenxiang Guo, **Changhao Pan**, Zhou Zhao. \| [![](https://img.shields.io/github/stars/dieKarotte/ASAudio?style=social&label=ASAudio+Stars)](https://github.com/dieKarotte/ASAudio)
 
