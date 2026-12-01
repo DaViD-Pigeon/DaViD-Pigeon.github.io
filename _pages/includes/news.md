@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.12*  🎉 4 Papers are accepted by AAAI 2027!
 - *2026.08*  🎉 3 Papers are accepted by EMNLP 2026!
 - *2026.08*  🚀 We release [SwanTale](https://huggingface.co/papers/2608.02023), Hugging Face's #1 Paper of the Day!
 - *2026.06*  🚀 We release [SwanVoice](https://huggingface.co/papers/2605.30993), Hugging Face's #3 Paper of the Day!
