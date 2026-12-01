@@ -1,5 +1,5 @@
 # 📝 Publications
-*#* denotes co-first authors
+*#* denotes co-first authors, \* denotes corresponding author or project lead.
 
 ## 🗣 Text-to-Speech
 
@@ -54,6 +54,8 @@ Ruiqi Li#, Yu Zhang#, **Changhao Pan**#, et al.
 - SwanBench-Speech evaluates long-form speech generation across scenario coverage, automatic metrics, and model behavior analysis.
 </div>
 </div>
+
+- `AAAI-2027` [AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing](), Xueyi Pu#, **Changhao Pan**\*#, Yifu Chen#, et al.
 
 - `AACL-IJCNLP-2026` [Audio Editing in the Era of Foundation Models: A Survey](https://arxiv.org/abs/2606.23139), **Changhao Pan**, Yifei Fan, Fan Zhuo, Yifu Chen, Wenxiang Guo, Yu Zhang, et al. \| [**Project**](https://david-pigeon.github.io/audioeditsurvey_project/) \| [![](https://img.shields.io/github/stars/MM-Speech/AudioEditSurvey?style=social&label=AudioEditSurvey+Stars)](https://github.com/MM-Speech/AudioEditSurvey)
 
@@ -115,7 +117,7 @@ Ke Lei#, Yu Zhang#, **Changhao Pan**#, et al.
 
 - `AACL-IJCNLP-2025` [ASAudio: A Survey of Advanced Spatial Audio Research](https://arxiv.org/abs/2508.10924), Zhiyuan Zhu, Yu Zhang, Wenxiang Guo, **Changhao Pan**, Zhou Zhao. \| [![](https://img.shields.io/github/stars/dieKarotte/ASAudio?style=social&label=ASAudio+Stars)](https://github.com/dieKarotte/ASAudio)
 
-- `Preprint` [Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding](https://arxiv.org/abs/2606.10738), Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, **Changhao Pan**, Yu Zhang, et al. \| [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/dieKarotte/Spatial-Omni)
+- `AAAI-2027` [Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding](https://arxiv.org/abs/2606.10738), Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, **Changhao Pan**, Yu Zhang, et al. \| [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/dieKarotte/Spatial-Omni)
 
 ## 🎙 Singing Voice Synthesis
 <div class='paper-box'>
