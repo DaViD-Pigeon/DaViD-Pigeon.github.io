@@ -1,29 +1,47 @@
 name: Get Citation Data
 
-on: 
- page_build: 
- schedule:
-  - cron:  '0 8 * * *'
+on:
+  schedule:
+    - cron: '0 8 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/google_scholar_crawler.yaml'
+      - 'google_scholar_crawler/**'
+      - '_data/scholar_citations.json'
+
+concurrency: google-scholar-stats
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
     steps:
-    - uses: actions/checkout@v2
-    - name: Install Reqs
-      run: |
-        sudo apt-get install python3-setuptools
-    - name: Run
-      run: |
-        cd ./google_scholar_crawler
-        pip3 install -r requirements.txt
-        python3 main.py
-        cd ./results
-        git init
-        git config --local user.name "${GITHUB_ACTOR}"
-        export remote_repo="https://${GITHUB_ACTOR}:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
-        git add *.json
-        git commit -m "Updated Citation Data"
-        git push "${remote_repo}" HEAD:google-scholar-stats --force
-      env: 
-        GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+      - uses: actions/checkout@v4
+      - name: Fetch public citation counts
+        run: |
+          python3 -m unittest discover -s google_scholar_crawler
+          python3 google_scholar_crawler/main.py \
+            --catalog _data/scholar_citations.json \
+            --output "$RUNNER_TEMP/gs_data.json"
+      - name: Publish updated citation data
+        run: |
+          branch=google-scholar-stats
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch" >/dev/null; then
+            git fetch origin "refs/heads/$branch"
+            git switch --create "$branch" FETCH_HEAD
+          else
+            test "$?" -eq 2
+            git switch --orphan "$branch"
+          fi
+          cp "$RUNNER_TEMP/gs_data.json" gs_data.json
+          git add -- gs_data.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Update Google Scholar citation counts'
+            git push origin "HEAD:refs/heads/$branch"
+          fi

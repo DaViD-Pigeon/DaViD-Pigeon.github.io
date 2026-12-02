@@ -117,6 +117,26 @@ h1:before, .anchor:before {
     margin-top: -$scroll_offset;
 }
 
+.paper-box-text .scholar-citation {
+    display: inline-flex;
+    overflow: hidden;
+    vertical-align: middle;
+    border-radius: 3px;
+    color: #fff;
+    font: 11px/20px Verdana, sans-serif;
+    text-decoration: none;
+    white-space: nowrap;
+
+    > span:not(.sr-only) {
+        padding: 0 6px;
+        background: #555;
+    }
+
+    > .scholar-citation-count:not(.sr-only) {
+        background: #1769aa;
+    }
+}
+
 .badge {
     padding-left: 1rem;
     padding-right: 1rem;

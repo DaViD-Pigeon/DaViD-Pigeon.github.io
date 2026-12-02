@@ -1,0 +1,3 @@
+{%- assign scholar_author_id = include.paper_id | split: ':' | first -%}
+{%- assign scholar_count = site.data.scholar_citations.publications[include.paper_id].num_citations -%}
+<a class="scholar-citation" data-scholar-paper="{{ include.paper_id | escape }}" href="https://scholar.google.com/citations?view_op=view_citation&amp;user={{ scholar_author_id | url_encode }}&amp;citation_for_view={{ include.paper_id | url_encode }}"{% if scholar_count != nil %} title="Google Scholar citations as of {{ site.data.scholar_citations.updated | escape }}"{% endif %}><span>Google Scholar</span> <span class="scholar-citation-count">{% if scholar_count != nil %}{{ scholar_count }}{% else %}&ndash;{% endif %}</span><span class="sr-only"> citations</span></a>

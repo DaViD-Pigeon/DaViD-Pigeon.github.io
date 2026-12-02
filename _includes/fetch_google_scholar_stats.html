@@ -1,19 +1,29 @@
+{% if site.google_scholar_stats_use_cdn %}
+  {% assign scholar_feed = 'https://cdn.jsdelivr.net/gh/' | append: site.repository | append: '@google-scholar-stats/gs_data.json' %}
+{% else %}
+  {% assign scholar_feed = 'https://raw.githubusercontent.com/' | append: site.repository | append: '/google-scholar-stats/gs_data.json' %}
+{% endif %}
 <script>
-    $(document).ready(function () {
-        {% if site.google_scholar_stats_use_cdn %}
-        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
-        {% else %}
-        var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
-        {% endif %}
-        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
-            var totalCitation = data['citedby']
-            document.getElementById('total_cit').innerHTML = totalCitation;
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var numCitations = data['publications'][paperId]['num_citations']
-                element.innerHTML = '| Citations: ' + numCitations;
-            });
+  (() => {
+    const badges = document.querySelectorAll('[data-scholar-paper]');
+    if (!badges.length) return;
+
+    fetch({{ scholar_feed | jsonify }})
+      .then(response => response.ok ? response.json() : null)
+      .then(data => {
+        const publications = data && data.publications;
+        if (!publications) return;
+
+        badges.forEach(badge => {
+          const paper = publications[badge.dataset.scholarPaper];
+          if (!paper || !Number.isSafeInteger(paper.num_citations) || paper.num_citations < 0) return;
+
+          badge.querySelector('.scholar-citation-count').textContent = paper.num_citations;
+          if (/^\d{4}-\d{2}-\d{2}$/.test(data.updated)) {
+            badge.title = 'Google Scholar citations as of ' + data.updated;
+          }
         });
-    })
+      })
+      .catch(() => { /* Keep the citation snapshot already rendered by Jekyll. */ });
+  })();
 </script>
