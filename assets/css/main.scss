@@ -88,6 +88,26 @@
 }
 
 $scroll_offset : 2em;
+
+.paper-box .paper-box-image .swanaligner2-teaser {
+    width: 100%;
+    max-width: 400px;
+
+    .swanaligner2-teaser-frame {
+        // Keep the upper-left 1542 x 660 px of the 1600 x 800 px teaser.
+        aspect-ratio: 1542 / 660;
+        overflow: hidden;
+        box-shadow: 3px 3px 6px #888;
+
+        img {
+            display: block;
+            width: 103.76%;
+            max-width: none;
+            box-shadow: none;
+        }
+    }
+}
+
 h1:before, .anchor:before { 
     content: ''; 
     display: block; 

@@ -38,6 +38,26 @@ Ruiqi Li#, Yu Zhang#, **Changhao Pan**#, et al.
 </div>
 </div>
 
+<div class='paper-box' id="swanaligner2">
+    <div class='paper-box-image'>
+        <div class='swanaligner2-teaser'>
+            <div class="badge">AAAI 2027</div>
+            <div class='swanaligner2-teaser-frame'>
+                <img src='../../images/swanaligner2.png' alt="Overview of alignment-guided post-training for TTS pause timing">
+            </div>
+        </div>
+    </div>
+        <div class='paper-box-text' markdown="1">
+
+**Improving TTS Pause Timing through Alignment-Guided Post-Training** \\
+**Changhao Pan**#, Zhuan Zhou#, Ruiqi Li\*, et al.
+
+[**Project**]() \| [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)]()
+
+- We use SwanAligner2 and a punctuation-aware reward to improve pause timing and listener-rated prosody across three TTS architectures while maintaining comparable overall speech quality.
+</div>
+</div>
+
 <div class='paper-box'>
     <div class='paper-box-image'>
         <div>
@@ -55,9 +75,9 @@ Ruiqi Li#, Yu Zhang#, **Changhao Pan**#, et al.
 </div>
 </div>
 
-- `AAAI-2027` [AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing](), Xueyi Pu#, **Changhao Pan**\*#, Yifu Chen#, et al.
+- `AAAI 2027` [AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing](), Xueyi Pu#, **Changhao Pan**\*#, Yifu Chen#, et al.
 
-- `AACL-IJCNLP-2026` [Audio Editing in the Era of Foundation Models: A Survey](https://arxiv.org/abs/2606.23139), **Changhao Pan**, Yifei Fan, Fan Zhuo, Yifu Chen, Wenxiang Guo, Yu Zhang, et al. \| [**Project**](https://david-pigeon.github.io/audioeditsurvey_project/) \| [![](https://img.shields.io/github/stars/MM-Speech/AudioEditSurvey?style=social&label=AudioEditSurvey+Stars)](https://github.com/MM-Speech/AudioEditSurvey)
+- `AACL-IJCNLP 2026` [Audio Editing in the Era of Foundation Models: A Survey](https://arxiv.org/abs/2606.23139), **Changhao Pan**, Yifei Fan, Fan Zhuo, Yifu Chen, Wenxiang Guo, Yu Zhang, et al. \| [**Project**](https://david-pigeon.github.io/audioeditsurvey_project/) \| [![](https://img.shields.io/github/stars/MM-Speech/AudioEditSurvey?style=social&label=AudioEditSurvey+Stars)](https://github.com/MM-Speech/AudioEditSurvey)
 
 - `Preprint` [VoxAudio: Vocalized Audio Synthesis via Multi-Reward Autoregressive Flow Matching](https://arxiv.org/abs/2608.12951), Wenxiang Guo, **Changhao Pan**, Ziyue Jiang, Zhou Zhao, Fei Wu. \| [**Project**](https://voxaudio.github.io/)
 
@@ -107,17 +127,17 @@ Ke Lei#, Yu Zhang#, **Changhao Pan**#, et al.
 </div>
 </div>
 
-- `ACM-MM-2025` [A Multimodal Evaluation Framework for Spatial Audio Playback Systems: From Localization to Listener Preference](https://dl.acm.org/doi/10.1145/3746027.3755571), **Changhao Pan**#, Wenxiang Guo#, Yu Zhang#, et al. \| [**Project**](https://david-pigeon.github.io/mesa-demo/)
+- `ACM-MM 2025` [A Multimodal Evaluation Framework for Spatial Audio Playback Systems: From Localization to Listener Preference](https://dl.acm.org/doi/10.1145/3746027.3755571), **Changhao Pan**#, Wenxiang Guo#, Yu Zhang#, et al. \| [**Project**](https://david-pigeon.github.io/mesa-demo/)
 
-- `ACMMM-2025` [ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting](https://arxiv.org/abs/2504.20630), Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al. \| [![](https://img.shields.io/github/stars/AaronZ345/ISDrama?style=social&label=ISDrama+Stars)](https://github.com/AaronZ345/ISDrama) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue?label=Dataset)](https://huggingface.co/datasets/AaronZ345/MRSDrama) [**Project**](https://aaronz345.github.io/ISDramaDemo/) 
+- `ACMMM 2025` [ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting](https://arxiv.org/abs/2504.20630), Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al. \| [![](https://img.shields.io/github/stars/AaronZ345/ISDrama?style=social&label=ISDrama+Stars)](https://github.com/AaronZ345/ISDrama) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue?label=Dataset)](https://huggingface.co/datasets/AaronZ345/MRSDrama) [**Project**](https://aaronz345.github.io/ISDramaDemo/)
 
-- `EMNLP-2026` [SwanWeave: One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing](https://arxiv.org/abs/2609.04975), Ke Lei, Chenyuhao Wen, Yu Zhang, Wenxiang Guo, **Changhao Pan**, et al. \| [![](https://img.shields.io/github/stars/MM-Speech/SwanWeave?style=social&label=SwanWeave+Stars)](https://github.com/MM-Speech/SwanWeave)
+- `EMNLP 2026` [SwanWeave: One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing](https://arxiv.org/abs/2609.04975), Ke Lei, Chenyuhao Wen, Yu Zhang, Wenxiang Guo, **Changhao Pan**, et al. \| [![](https://img.shields.io/github/stars/MM-Speech/SwanWeave?style=social&label=SwanWeave+Stars)](https://github.com/MM-Speech/SwanWeave)
 
-- `EMNLP-2026` [CSAVocoder: A Causal Spatial Audio Vocoder Towards Real-Time Spatial Audio Generation](https://arxiv.org/abs/2608.25404), Zhiyuan Zhu, Han Wang, Wenxiang Guo, Yu Zhang, **Changhao Pan**, et al.
+- `EMNLP 2026` [CSAVocoder: A Causal Spatial Audio Vocoder Towards Real-Time Spatial Audio Generation](https://arxiv.org/abs/2608.25404), Zhiyuan Zhu, Han Wang, Wenxiang Guo, Yu Zhang, **Changhao Pan**, et al.
 
-- `AACL-IJCNLP-2025` [ASAudio: A Survey of Advanced Spatial Audio Research](https://arxiv.org/abs/2508.10924), Zhiyuan Zhu, Yu Zhang, Wenxiang Guo, **Changhao Pan**, Zhou Zhao. \| [![](https://img.shields.io/github/stars/dieKarotte/ASAudio?style=social&label=ASAudio+Stars)](https://github.com/dieKarotte/ASAudio)
+- `AACL-IJCNLP 2025` [ASAudio: A Survey of Advanced Spatial Audio Research](https://arxiv.org/abs/2508.10924), Zhiyuan Zhu, Yu Zhang, Wenxiang Guo, **Changhao Pan**, Zhou Zhao. \| [![](https://img.shields.io/github/stars/dieKarotte/ASAudio?style=social&label=ASAudio+Stars)](https://github.com/dieKarotte/ASAudio)
 
-- `AAAI-2027` [Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding](https://arxiv.org/abs/2606.10738), Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, **Changhao Pan**, Yu Zhang, et al. \| [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/dieKarotte/Spatial-Omni)
+- `AAAI 2027` [Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding](https://arxiv.org/abs/2606.10738), Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, **Changhao Pan**, Yu Zhang, et al. \| [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/dieKarotte/Spatial-Omni)
 
 ## 🎙 Singing Voice Synthesis
 <div class='paper-box'>
@@ -155,24 +175,26 @@ Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al.
 </div>
 </div>
 
-- `AACL-IJCNLP-2025(Oral)` [Synthetic Singers: A Review of Deep-Learning-based Singing Voice Synthesis Approaches](https://aclanthology.org/2025.ijcnlp-long.24/), **Changhao Pan**, Dongyu Yao, Yu Zhang, et al. \| [![](https://img.shields.io/github/stars/DaViD-Pigeon/SyntheticSingers?style=social&label=SyntheticSingers+Stars)](https://github.com/DaViD-Pigeon/SyntheticSingers)
+- `AACL-IJCNLP 2025(Oral)` [Synthetic Singers: A Review of Deep-Learning-based Singing Voice Synthesis Approaches](https://aclanthology.org/2025.ijcnlp-long.24/), **Changhao Pan**, Dongyu Yao, Yu Zhang, et al. \| [![](https://img.shields.io/github/stars/DaViD-Pigeon/SyntheticSingers?style=social&label=SyntheticSingers+Stars)](https://github.com/DaViD-Pigeon/SyntheticSingers)
 
-- `ACL 2025(Findings)` [STARS: A Unified Framework for Singing Transcription, Alignment, and Refined Style Annotation](https://arxiv.org/pdf/2507.06670), Wenxiang Guo#, Yu Zhang#, **Changhao Pan**#, et al. \| [**Project**](https://gwx314.github.io/stars-demo/) \| [![](https://img.shields.io/github/stars/gwx314/STARS?style=social&label=STARS+Stars)](https://github.com/gwx314/STARS)
+- `ACL 2025` [STARS: A Unified Framework for Singing Transcription, Alignment, and Refined Style Annotation](https://arxiv.org/pdf/2507.06670), Wenxiang Guo#, Yu Zhang#, **Changhao Pan**#, et al. \| [**Project**](https://gwx314.github.io/stars-demo/) \| [![](https://img.shields.io/github/stars/gwx314/STARS?style=social&label=STARS+Stars)](https://github.com/gwx314/STARS)
 
-- `ACL 2025(Findings)` [TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis](https://arxiv.org/abs/2505.14910), Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al. \| [**Project**](https://aaronz345.github.io/TCSinger2Demo/) \| [![](https://img.shields.io/github/stars/AaronZ345/TCSinger2?style=social&label=TCSinger2+Stars)](https://github.com/AaronZ345/TCSinger2)
+- `ACL 2025` [TCSinger 2: Customizable Multilingual Zero-shot Singing Voice Synthesis](https://arxiv.org/abs/2505.14910), Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al. \| [**Project**](https://aaronz345.github.io/TCSinger2Demo/) \| [![](https://img.shields.io/github/stars/AaronZ345/TCSinger2?style=social&label=TCSinger2+Stars)](https://github.com/AaronZ345/TCSinger2)
 
-- `EMNLP-2024` [TCSinger: Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control](https://arxiv.org/abs/2409.15977v2), Yu Zhang, Ziyue Jiang, Ruiqi Li, **Changhao Pan**, Jinzheng He, Rongjie Huang, Chuxin Wang, Zhou Zhao. ｜ [**Project**](https://aaronz345.github.io/TCSingerDemo/) \| [![](https://img.shields.io/github/stars/AaronZ345/TCSinger?style=social&label=TCSinger+Stars)](https://github.com/AaronZ345/TCSinger)
+- `EMNLP 2024` [TCSinger: Zero-Shot Singing Voice Synthesis with Style Transfer and Multi-Level Style Control](https://arxiv.org/abs/2409.15977v2), Yu Zhang, Ziyue Jiang, Ruiqi Li, **Changhao Pan**, Jinzheng He, Rongjie Huang, Chuxin Wang, Zhou Zhao. ｜ [**Project**](https://aaronz345.github.io/TCSingerDemo/) \| [![](https://img.shields.io/github/stars/AaronZ345/TCSinger?style=social&label=TCSinger+Stars)](https://github.com/AaronZ345/TCSinger)
 
-- `AAAI-2025` [TechSinger: Technique Controllable Multilingual Singing Voice Synthesis via Flow Matching](), Wenxiang Guo, Yu Zhang, **Changhao Pan**, et. al.  \| [**Project**](https://gwx314.github.io/tech-singer/) \| [![](https://img.shields.io/github/stars/gwx314/TechSinger?style=social&label=TechSinger+Stars)](https://github.com/gwx314/TechSinger)
+- `AAAI 2025` [TechSinger: Technique Controllable Multilingual Singing Voice Synthesis via Flow Matching](), Wenxiang Guo, Yu Zhang, **Changhao Pan**, et. al.  \| [**Project**](https://gwx314.github.io/tech-singer/) \| [![](https://img.shields.io/github/stars/gwx314/TechSinger?style=social&label=TechSinger+Stars)](https://github.com/gwx314/TechSinger)
 
 ## 📹 Audio-Visual Generation
 
 - `Technical Report` [ALIVE: Animate Your World with Lifelike Audio-Video Generation](https://arxiv.org/abs/2602.08682), Ying Guo, Qijun Gan, Yifu Zhang, et al. \\
 Contributor: **Changhao Pan**
 
-- `ICML-2026` [TMD-Bench: A Multi-Level Evaluation Paradigm for Music-Dance Co-Generation](https://arxiv.org/abs/2605.01809v1), Xiaoda yang#, Majun Zhang#, **Changhao Pan**, et al.
+- `ICML 2026` [TMD-Bench: A Multi-Level Evaluation Paradigm for Music-Dance Co-Generation](https://arxiv.org/abs/2605.01809v1), Xiaoda yang#, Majun Zhang#, **Changhao Pan**, et al.
 
-- `Arxiv` [ImVideoEdit: Image-learning Video Editing via 2D Spatial Difference Attention Blocks](https://arxiv.org/abs/2604.07958), Jiayang Xu, Fan Zhuo, Majun Zhang, **Changhao Pan**, et al. 
+- `AAAI 2027` [MSESpace: Benchmarking Multi-shot Video Editing](), [Jiayang Xu](https://openreview.net/profile?id=~Jiayang_Xu3), [Majun Zhang](https://openreview.net/profile?id=~Majun_Zhang1), [Xiaoda Yang](https://openreview.net/profile?id=~Xiaoda_Yang1), [Jinting Wang](https://openreview.net/profile?id=~Jinting_Wang2), [Sashuai Zhou](https://openreview.net/profile?id=~Sashuai_Zhou2), [Zehan Wang](https://openreview.net/profile?id=~Zehan_Wang2), [Siyu Chen](https://openreview.net/profile?id=~Siyu_Chen14), [**Changhao Pan**](https://openreview.net/profile?id=~Changhao_Pan1), et al.
+
+- `Preprint` [ImVideoEdit: Image-learning Video Editing via 2D Spatial Difference Attention Blocks](https://arxiv.org/abs/2604.07958), Jiayang Xu, Fan Zhuo, Majun Zhang, **Changhao Pan**, et al.
 
 ## Others
 
