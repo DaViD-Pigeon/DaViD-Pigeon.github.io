@@ -17,6 +17,7 @@ Yu Zhang#, Ruiqi Li#, **Changhao Pan**#, et al.
 [**Project**](https://swanaigc.github.io/#swantale) \| [**#1st of the Daily Paper**](https://huggingface.co/papers/2608.02023)
 
 - SwanTale is a unified model for multi-speaker expressive speech and audio generation across instruct and zero-shot tasks.
+- This paper has been accepted by ICLR 2027!
 </div>
 </div>
 
