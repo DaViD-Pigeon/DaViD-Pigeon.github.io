@@ -42,7 +42,7 @@ Ruiqi Li#, Yu Zhang#, **Changhao Pan**#, et al.
 <div class='paper-box' id="swanaligner2">
     <div class='paper-box-image'>
         <div class='swanaligner2-teaser'>
-            <div class="badge">AAAI 2027</div>
+            <div class="badge">AAAI 2027(Oral)</div>
             <div class='swanaligner2-teaser-frame'>
                 <img src='../../images/swanaligner2.png' alt="Overview of alignment-guided post-training for TTS pause timing">
             </div>
@@ -76,19 +76,11 @@ Ruiqi Li#, Yu Zhang#, **Changhao Pan**#, et al.
 </div>
 </div>
 
-- `AAAI 2027` [AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing](), Xueyi Pu#, **Changhao Pan**\*#, Yifu Chen#, et al.
+- `AAAI 2027(Oral)` [AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing](), Xueyi Pu#, **Changhao Pan**\*#, Yifu Chen#, et al.
 
 - `AACL-IJCNLP 2026` [Audio Editing in the Era of Foundation Models: A Survey](https://arxiv.org/abs/2606.23139), **Changhao Pan**, Yifei Fan, Fan Zhuo, Yifu Chen, Wenxiang Guo, Yu Zhang, et al. \| [**Project**](https://david-pigeon.github.io/audioeditsurvey_project/) \| [![](https://img.shields.io/github/stars/MM-Speech/AudioEditSurvey?style=social&label=AudioEditSurvey+Stars)](https://github.com/MM-Speech/AudioEditSurvey)
 
 - `Preprint` [VoxAudio: Vocalized Audio Synthesis via Multi-Reward Autoregressive Flow Matching](https://arxiv.org/abs/2608.12951), Wenxiang Guo, **Changhao Pan**, Ziyue Jiang, Zhou Zhao, Fei Wu. \| [**Project**](https://voxaudio.github.io/)
-
-- `ACL 2026` [Modeling and Benchmarking Spoken Dialogue Rewards with Modality and Colloquialness](https://arxiv.org/abs/2603.14889), Jingyu Lu, Yuhan Wang, Fan Zhuo, Xize Cheng, **Changhao Pan**, et al.
-
-- `Technical Report` [Omni Interaction Agent Technical Report](https://arxiv.org/abs/2609.08977), Orantqing, Shengpeng Ji, Junlong Tong, Jialong Zuo, Dongjie Fu, Di Cao, Yangzhuo Li, Shangda Wu, Franz, Evan, Theron Veyra, **Changhao Pan**, et al. \| [**Project**](https://omni-interaction-gander.github.io/) \| [![](https://img.shields.io/github/stars/Omni-Interaction-Gander/Omni-Interaction-Agent?style=social&label=Gander+Stars)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent)
-
-- `EMNLP 2026` [Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems](https://arxiv.org/abs/2606.19453), Jingyu Lu, Yuhan Wang, Jianming Luo, Yifu Chen, Tianle Liang, Shengpeng Ji, Ziyue Jiang, Xiaoda Yang, Yu Zhang, **Changhao Pan** et al. \| [**Project**](https://github.com/DuplexLM/DuplexSurvey)
-
-
 
 ## 👂 Spatial Audio
 
@@ -128,6 +120,8 @@ Ke Lei#, Yu Zhang#, **Changhao Pan**#, et al.
 </div>
 </div>
 
+- `ICLR 2027` [ISAudio: Interactive Spatial Audio Generation for World Models](), Wenxiang Guo, Zhiyuan Zhu, **Changhao Pan**, et al.
+
 - `ACM-MM 2025` [A Multimodal Evaluation Framework for Spatial Audio Playback Systems: From Localization to Listener Preference](https://dl.acm.org/doi/10.1145/3746027.3755571), **Changhao Pan**#, Wenxiang Guo#, Yu Zhang#, et al. \| [**Project**](https://david-pigeon.github.io/mesa-demo/)
 
 - `ACMMM 2025` [ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting](https://arxiv.org/abs/2504.20630), Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al. \| [![](https://img.shields.io/github/stars/AaronZ345/ISDrama?style=social&label=ISDrama+Stars)](https://github.com/AaronZ345/ISDrama) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue?label=Dataset)](https://huggingface.co/datasets/AaronZ345/MRSDrama) [**Project**](https://aaronz345.github.io/ISDramaDemo/)
@@ -138,7 +132,37 @@ Ke Lei#, Yu Zhang#, **Changhao Pan**#, et al.
 
 - `AACL-IJCNLP 2025` [ASAudio: A Survey of Advanced Spatial Audio Research](https://arxiv.org/abs/2508.10924), Zhiyuan Zhu, Yu Zhang, Wenxiang Guo, **Changhao Pan**, Zhou Zhao. \| [![](https://img.shields.io/github/stars/dieKarotte/ASAudio?style=social&label=ASAudio+Stars)](https://github.com/dieKarotte/ASAudio)
 
-- `AAAI 2027` [Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding](https://arxiv.org/abs/2606.10738), Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, **Changhao Pan**, Yu Zhang, et al. \| [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/dieKarotte/Spatial-Omni)
+- `AAAI 2027(Oral)` [Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding](https://arxiv.org/abs/2606.10738), Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, **Changhao Pan**, Yu Zhang, et al. \| [![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/dieKarotte/Spatial-Omni)
+
+## 💬 Omni-Interaction
+
+<div class='paper-box'>
+    <div class='paper-box-image'>
+        <div>
+            <div class="badge">Preprint</div>
+            <img src='../../images/AudioGram.png' alt="AudioGram: sound generation, spectrogram reading, and results across 12 tasks" width="100%">
+        </div>
+    </div>
+    <div class='paper-box-text' markdown="1">
+
+[Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models](https://arxiv.org/abs/2612.22854) \\
+**Changhao Pan**#, Xueyi Pu#, Yifu Chen#, et al.
+
+[![AudioGram Stars](https://img.shields.io/github/stars/MM-Speech/AudioGram?style=social&label=AudioGram+Stars)](https://github.com/MM-Speech/AudioGram) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue?label=Dataset)](https://huggingface.co/datasets/DavidPigeon/AudioGram) [**Project**](https://david-pigeon.github.io/audiogram_proj_page/)
+
+- AudioGram tests whether LLMs can read and write sound using only text across 12 tasks spanning speech, environmental sounds, and music.
+</div>
+</div>
+
+- `ICLR 2027` [RubriVox: From Rule-Based Reward Modeling to Spoken Dialogue Policy Optimization](), Yifu Chen, Yangzhuo Li, Shengpeng Ji, **Changhao Pan**, et al.
+
+- `ICLR 2027` [Eliciting Latent Capabilities in Spoken Dialogue Models via On-Policy Self-Distillation](), Fan Zhuo, Yifu Chen, Guangyan Zhang, **Changhao Pan**, et al.
+
+- `Technical Report` [Omni Interaction Agent Technical Report](https://arxiv.org/abs/2609.08977), Orantqing, Shengpeng Ji, Junlong Tong, Jialong Zuo, Dongjie Fu, Di Cao, Yangzhuo Li, Shangda Wu, Franz, Evan, Theron Veyra, **Changhao Pan**, et al. \| [**Project**](https://omni-interaction-gander.github.io/) \| [![](https://img.shields.io/github/stars/Omni-Interaction-Gander/Omni-Interaction-Agent?style=social&label=Gander+Stars)](https://github.com/Omni-Interaction-Gander/Omni-Interaction-Agent)
+
+- `ACL 2026` [Modeling and Benchmarking Spoken Dialogue Rewards with Modality and Colloquialness](https://arxiv.org/abs/2603.14889), Jingyu Lu, Yuhan Wang, Fan Zhuo, Xize Cheng, **Changhao Pan**, et al.
+
+- `EMNLP 2026` [Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems](https://arxiv.org/abs/2606.19453), Jingyu Lu, Yuhan Wang, Jianming Luo, Yifu Chen, Tianle Liang, Shengpeng Ji, Ziyue Jiang, Xiaoda Yang, Yu Zhang, **Changhao Pan** et al. \| [**Project**](https://github.com/DuplexLM/DuplexSurvey)
 
 ## 🎙 Singing Voice Synthesis
 <div class='paper-box'>
@@ -188,12 +212,14 @@ Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al.
 
 ## 📹 Audio-Visual Generation
 
+- `ICLR 2027` [Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer](), Jiayang Xu, Majun Zhang, Siyu Chen, **Changhao Pan**, et al.
+
 - `Technical Report` [ALIVE: Animate Your World with Lifelike Audio-Video Generation](https://arxiv.org/abs/2602.08682), Ying Guo, Qijun Gan, Yifu Zhang, et al. \\
 Contributor: **Changhao Pan**
 
 - `ICML 2026` [TMD-Bench: A Multi-Level Evaluation Paradigm for Music-Dance Co-Generation](https://arxiv.org/abs/2605.01809v1), Xiaoda yang#, Majun Zhang#, **Changhao Pan**, et al.
 
-- `AAAI 2027` [MSESpace: Benchmarking Multi-shot Video Editing](), [Jiayang Xu](https://openreview.net/profile?id=~Jiayang_Xu3), [Majun Zhang](https://openreview.net/profile?id=~Majun_Zhang1), [Xiaoda Yang](https://openreview.net/profile?id=~Xiaoda_Yang1), [Jinting Wang](https://openreview.net/profile?id=~Jinting_Wang2), [Sashuai Zhou](https://openreview.net/profile?id=~Sashuai_Zhou2), [Zehan Wang](https://openreview.net/profile?id=~Zehan_Wang2), [Siyu Chen](https://openreview.net/profile?id=~Siyu_Chen14), [**Changhao Pan**](https://openreview.net/profile?id=~Changhao_Pan1), et al.
+- `AAAI 2027` [MSESpace: Benchmarking Multi-shot Video Editing](), Jiayang Xu, Majun Zhang, Xiaoda Yang, Jinting Wang, Sashuai Zhou, Zehan Wang, Siyu Chen, **Changhao Pan**, et al.
 
 - `Preprint` [ImVideoEdit: Image-learning Video Editing via 2D Spatial Difference Attention Blocks](https://arxiv.org/abs/2604.07958), Jiayang Xu, Fan Zhuo, Majun Zhang, **Changhao Pan**, et al.
 
