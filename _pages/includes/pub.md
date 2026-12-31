@@ -212,9 +212,6 @@ Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al.
 
 - `ICLR 2027` [Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer](), Jiayang Xu, Majun Zhang, Siyu Chen, **Changhao Pan**, et al.
 
-- `Technical Report` [ALIVE: Animate Your World with Lifelike Audio-Video Generation](https://arxiv.org/abs/2602.08682), Ying Guo, Qijun Gan, Yifu Zhang, et al. \\
-Contributor: **Changhao Pan**
-
 - `ICML 2026` [TMD-Bench: A Multi-Level Evaluation Paradigm for Music-Dance Co-Generation](https://arxiv.org/abs/2605.01809v1), Xiaoda yang#, Majun Zhang#, **Changhao Pan**, et al.
 
 - `AAAI 2027` [MSESpace: Benchmarking Multi-shot Video Editing](), Jiayang Xu, Majun Zhang, Xiaoda Yang, Jinting Wang, Sashuai Zhou, Zehan Wang, Siyu Chen, **Changhao Pan**, et al.
