@@ -122,8 +122,6 @@ Ke Lei#, Yu Zhang#, **Changhao Pan**#, et al.
 
 - `ICLR 2027` [ISAudio: Interactive Spatial Audio Generation for World Models](), Wenxiang Guo, Zhiyuan Zhu, **Changhao Pan**, et al.
 
-- `ACM-MM 2025` [A Multimodal Evaluation Framework for Spatial Audio Playback Systems: From Localization to Listener Preference](https://dl.acm.org/doi/10.1145/3746027.3755571), **Changhao Pan**#, Wenxiang Guo#, Yu Zhang#, et al. \| [**Project**](https://david-pigeon.github.io/mesa-demo/)
-
 - `ACMMM 2025` [ISDrama: Immersive Spatial Drama Generation through Multimodal Prompting](https://arxiv.org/abs/2504.20630), Yu Zhang#, Wenxiang Guo#, **Changhao Pan**#, et al. \| [![](https://img.shields.io/github/stars/AaronZ345/ISDrama?style=social&label=ISDrama+Stars)](https://github.com/AaronZ345/ISDrama) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue?label=Dataset)](https://huggingface.co/datasets/AaronZ345/MRSDrama) [**Project**](https://aaronz345.github.io/ISDramaDemo/)
 
 - `EMNLP 2026` [SwanWeave: One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing](https://arxiv.org/abs/2609.04975), Ke Lei, Chenyuhao Wen, Yu Zhang, Wenxiang Guo, **Changhao Pan**, et al. \| [![](https://img.shields.io/github/stars/MM-Speech/SwanWeave?style=social&label=SwanWeave+Stars)](https://github.com/MM-Speech/SwanWeave)
